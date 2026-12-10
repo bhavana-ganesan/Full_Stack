@@ -18,7 +18,7 @@ const diskUpload=async(req,res,next)=>{
 
       const file=await File.create({
         fileName:req.file.filename,
-        fileUrl:`http://local:${process.env.PORT}/upload/${req.file.filename}`,
+        fileUrl:`http://localhost:${process.env.PORT}/upload/${req.file.filename}`,
         fileType:req.file.mimetype,
         fileSize:req.file.size
       })
