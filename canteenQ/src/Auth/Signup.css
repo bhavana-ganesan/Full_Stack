@@ -1,0 +1,48 @@
+/* .signup-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f1f5f9;
+}
+
+.signup-form {
+    background: white;
+    padding: 35px;
+    width: 350px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px #ccc;
+}
+
+.signup-form h2 {
+    color: #1e293b;
+}
+
+.signup-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.signup-form button {
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.signup-form button:hover {
+    background: #1d4ed8;
+}
+
+.signup-form a {
+    color: #2563eb;
+    text-decoration: none;
+} */
