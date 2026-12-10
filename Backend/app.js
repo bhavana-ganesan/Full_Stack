@@ -14,7 +14,7 @@ const app=express();
 
 app.use(express.json());
 app.use(cors({
-    origin:'https://full-stack-six-pink.vercel.app/',
+    origin:true,
     credentials:true
 }));
 app.use(helmet());
