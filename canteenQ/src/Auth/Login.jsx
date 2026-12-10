@@ -8,7 +8,7 @@ const Login = () => {
     })
 
     const navigate=useNavigate();
-    const API='http://localhost:3000'
+    const API='https://full-stack-aot0.onrender.com'
     const userSchema = z.object({
         email : z.string().email("Invalid Email"),
         password : z.string().min(8,"Enter atleast 8 characters")

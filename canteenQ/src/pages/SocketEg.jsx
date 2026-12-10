@@ -9,7 +9,7 @@ const SocketEg = () => {
     const [connected,setConnected] = useState(false);
     const [socket, setSocket] = useState(null);
     useEffect(()=>{
-        const newSocket = io('http://localhost:3000',{
+        const newSocket = io('https://full-stack-aot0.onrender.com',{
           withCredentials:true
         });
         setSocket(newSocket);
