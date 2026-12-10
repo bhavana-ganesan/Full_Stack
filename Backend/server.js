@@ -16,24 +16,27 @@ const io = new Server(server,{
     }
 })
 
-io.use((socket,next)=>{
-    try{
-        const token = parse(socket.handshake.headers.cookie).token;
-        console.log(token)
-        if(!token){
-            return next(new Error("Login First"));
+io.use((socket, next) => {
+    try {
+        const cookies = parse(socket.handshake.headers.cookie || '');
+        const token = cookies.token;
+
+        if (!token) {
+            return next(new Error("Do Login First"));
         }
-        const decoded =  jwt.verify(token, process.env.JWT_SECRET);
+
+        const decoded = jwt.verify(token, process.env.JWT_SECRET);
+
         socket.user = decoded;
 
-        console.log("Auth Successfull");
+        console.log("Authentication Successful");
         next();
-    
-        }catch(error){
-           console.log("Auth Not Successfull");
-           next(new Error(error.message))
-        }
-})
+
+    } catch (error) {
+        console.log("Authentication Failed:", error.message);
+        next(new Error("Invalid or Expired Token"));
+    }
+});
 
 io.on('connection',(socket)=>{
     console.log("User Connected");

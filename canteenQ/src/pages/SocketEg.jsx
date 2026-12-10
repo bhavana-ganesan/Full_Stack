@@ -10,8 +10,8 @@ const SocketEg = () => {
     const [socket, setSocket] = useState(null);
     useEffect(()=>{
         const newSocket = io('https://full-stack-aot0.onrender.com',{
-          withCredentials:true
-        });
+    withCredentials: true
+});
         setSocket(newSocket);
         newSocket.on('connect',()=>{
             console.log("Server Connected : ",newSocket.id);
