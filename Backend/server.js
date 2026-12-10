@@ -9,7 +9,7 @@ const connectDB = require('./config/db');
 const server = http.createServer(app);
 const io = new Server(server,{
     cors:{
-        origin:true,
+        origin:"https://full-stack-aot0.onrender.com",
         methods : ['GET','POST','PUT','DELETE'],
         credentials : true,
         allowedHeaders:["Content-Type","Authorization"]
